@@ -1,0 +1,6 @@
+# Minimal, kompatible Versionen (NumPy<2) für dieses Projekt
+numpy
+pandas
+scikit-learn
+matplotlib
+
